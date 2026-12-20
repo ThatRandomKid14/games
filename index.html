@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Neon Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <header class="hud">
+      <div class="title">NEON <span>SNAKE</span></div>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">SCORE</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">HIGH</span>
+          <span id="high-score">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+      <!-- Start / Pause / Game Over Overlay -->
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">NEON SNAKE</h2>
+        <p id="overlay-subtitle">Use Arrow Keys, WASD, or Swipe</p>
+        <button id="start-btn" class="btn">PLAY</button>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <button id="pause-btn" class="btn btn-secondary" disabled>PAUSE</button>
+      <button id="restart-btn" class="btn btn-secondary">RESTART</button>
+    </div>
+
+    <!-- Mobile / Touch D-Pad -->
+    <div class="d-pad" aria-label="Touch controls">
+      <button class="d-btn up" data-dir="up" aria-label="Up">▲</button>
+      <button class="d-btn left" data-dir="left" aria-label="Left">◀</button>
+      <button class="d-btn down" data-dir="down" aria-label="Down">▼</button>
+      <button class="d-btn right" data-dir="right" aria-label="Right">▶</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
