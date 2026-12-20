@@ -116,7 +116,7 @@ function tick() {
 
   // Food collision
   if (head.x === food.x && head.y === food.y) {
-    score += 10;
+    score += 1;
     scoreEl.textContent = score;
     speed = Math.max(MIN_SPEED, speed - 3);
     spawnFood();
